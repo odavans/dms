@@ -30,7 +30,7 @@ PKGS=(
     gvfs
     gvfs-mtp
     i2c-tools
-    kdeconnect
+    #kdeconnect
     kimageformats
     lhasa
     lib32-gamemode
@@ -75,6 +75,7 @@ PKGS=(
     webkitgtk-6.0
     wl-clipboard
     wtype
+    xdg-desktop-portal-gnome
     xdg-user-dirs-gtk
     xorg-fonts-misc
     zip
