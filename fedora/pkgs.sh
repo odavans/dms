@@ -25,7 +25,7 @@ PKGS=(
     gvfs-mtp
     i2c-tools
     iwd
-    kde-connect
+    #kde-connect
     kernel-devel
     kernel-headers
     libva-nvidia-driver
