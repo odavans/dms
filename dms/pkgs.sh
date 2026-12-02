@@ -75,7 +75,7 @@ PKGS=(
     webkitgtk-6.0
     wl-clipboard
     wtype
-    #xdg-desktop-portal-gnome
+    xdg-desktop-portal-gnome
     xdg-user-dirs-gtk
     xorg-fonts-misc
     zip
