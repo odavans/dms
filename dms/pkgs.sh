@@ -30,7 +30,7 @@ PKGS=(
     gvfs
     gvfs-mtp
     i2c-tools
-    #kdeconnect
+    kdeconnect
     kimageformats
     lhasa
     lib32-gamemode
