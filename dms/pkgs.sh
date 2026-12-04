@@ -15,6 +15,7 @@ PKGS=(
     crow-translate
     cups-pk-helper
     dpkg
+    ell
     fastfetch
     file-roller
     firefox
