@@ -31,7 +31,7 @@ PKGS=(
     gvfs
     gvfs-mtp
     i2c-tools
-    kdeconnect
+    #kdeconnect
     kimageformats
     lhasa
     lib32-gamemode
@@ -45,6 +45,7 @@ PKGS=(
     lrzip
     mangohud
     nano
+    nautilus
     ntfs-3g
     ntfsprogs
     nvidia-open-dkms
@@ -77,7 +78,7 @@ PKGS=(
     wl-clipboard
     wtype
     xdg-desktop-portal-gnome
-    xdg-user-dirs-gtk
+    #xdg-user-dirs-gtk
     xorg-fonts-misc
     zip
 )
