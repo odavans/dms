@@ -53,7 +53,6 @@ PKGS=(
     nvidia-utils
     onnxruntime-cpu
     os-prober
-    p7zip
     papirus-icon-theme
     pkgfile
     power-profiles-daemon
