@@ -28,6 +28,8 @@ if [[ -f "$CONF_FILE" ]]; then
         "$CONF_FILE"
 fi
 
+gsettings set com.github.stunkymonkey.nautilus-open-any-terminal terminal kitty
+
 echo "set -g fish_greeting" >> "$HOME/.config/fish/config.fish"
 
 echo "__GL_SHADER_DISK_CACHE_SIZE=12000000000" > "$HOME/.config/environment.d/gaming.conf"
