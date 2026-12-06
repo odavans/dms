@@ -15,8 +15,8 @@ PKGS=(
     gcc
     gnome-boxes
     gnome-calculator
-    gnome-keyring
-    gnome-keyring-pam
+    #gnome-keyring
+    #gnome-keyring-pam
     gnome-text-editor
     google-noto-emoji-fonts
     grsync
@@ -37,6 +37,9 @@ PKGS=(
     mangohud
     nautilus
     nautilus-open-any-terminal
+    oo7-daemon
+    oo7-portal
+    pam_oo7
     papers
     papirus-icon-theme
     power-profiles-daemon
