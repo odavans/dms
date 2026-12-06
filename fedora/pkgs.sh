@@ -12,6 +12,7 @@ PKGS=(
     gamemode
     gamescope
     gcc
+    gnome-boxes
     gnome-calculator
     gnome-keyring
     gnome-keyring-pam
