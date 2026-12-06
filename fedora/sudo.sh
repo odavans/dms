@@ -40,6 +40,7 @@ chsh -s /usr/bin/fish "$USER_NAME"
 sensors-detect --auto > /dev/null
 
 systemctl enable coolercontrold
+systemctl --global enable oo7-daemon.service
 
 echo "ntsync" > /etc/modules-load.d/ntsync.conf
 echo "i2c-dev" > /etc/modules-load.d/i2c-dev.conf
