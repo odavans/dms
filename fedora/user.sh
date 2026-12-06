@@ -5,7 +5,6 @@ USER_DIRS=(
     "$HOME/.config/environment.d"
     "$HOME/.config/fish"
     "$HOME/.config/MangoHud"
-    #"$HOME/.config/xdg-desktop-portal"
     "$HOME/.local/share/Steam"
     "$HOME/.var/app/org.telegram.desktop/data/TelegramDesktop"
 )
