@@ -25,7 +25,6 @@ PKGS=(
     gvfs-mtp
     i2c-tools
     iwd
-    #kde-connect
     kernel-devel
     kernel-headers
     libva-nvidia-driver
@@ -35,6 +34,7 @@ PKGS=(
     loupe
     make
     mangohud
+    nautilus
     papers
     papirus-icon-theme
     power-profiles-daemon
@@ -42,7 +42,6 @@ PKGS=(
     steam
     topgrade
     wl-clipboard
-    xdg-desktop-portal-gnome
     xdg-user-dirs
     xorg-x11-drv-nvidia-cuda
 )
