@@ -24,7 +24,6 @@ PKGS=(
     gvfs
     gvfs-mtp
     i2c-tools
-    iwd
     kernel-devel
     kernel-headers
     libva-nvidia-driver
