@@ -31,11 +31,6 @@ cat <<'EOF' > /etc/NetworkManager/conf.d/archer-c64.conf
 wifi.powersave = 2
 EOF
 
-cat <<'EOF' > /etc/NetworkManager/conf.d/iwd.conf
-[device]
-wifi.backend=iwd
-EOF
-
 groupadd -f i2c
 groupadd -f plugdev
 usermod -aG i2c,plugdev "$USER_NAME"
@@ -45,7 +40,6 @@ chsh -s /usr/bin/fish "$USER_NAME"
 sensors-detect --auto > /dev/null
 
 systemctl enable coolercontrold
-systemctl enable iwd
 
 echo "ntsync" > /etc/modules-load.d/ntsync.conf
 echo "i2c-dev" > /etc/modules-load.d/i2c-dev.conf
@@ -53,5 +47,3 @@ echo "i2c-dev" > /etc/modules-load.d/i2c-dev.conf
 cat <<'EOF' > /etc/udev/rules.d/45-i2c.rules
 SUBSYSTEM=="i2c-dev", KERNEL=="i2c-[0-9]*", GROUP="i2c", MODE="0660"
 EOF
-
-firewall-cmd --permanent --add-service=kdeconnect
