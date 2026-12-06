@@ -4,6 +4,7 @@ PKGS=(
     akmod-nvidia
     android-tools
     breeze-cursor-theme
+    cliphist
     coolercontrol
     cups-pk-helper
     file-roller
