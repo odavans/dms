@@ -55,7 +55,7 @@ mkinitcpio -P
 #auth       requisite    pam_nologin.so
 #auth       include      system-local-login
 #auth       optional     pam_gnome_keyring.so
-account    include      system-local-login
+#account    include      system-local-login
 #session    include      system-local-login
 #session    optional     pam_gnome_keyring.so auto_start
 #EOF
