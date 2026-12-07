@@ -15,8 +15,6 @@ PKGS=(
     gcc
     gnome-boxes
     gnome-calculator
-    #gnome-keyring
-    #gnome-keyring-pam
     gnome-text-editor
     google-noto-emoji-fonts
     grsync
