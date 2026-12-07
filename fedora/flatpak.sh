@@ -5,6 +5,7 @@ flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.f
 flatpak install -y flathub \
   io.bassi.Amberol \
   com.brave.Browser \
+  io.github.celluloid_player.Celluloid \
   org.mozilla.firefox \
   com.github.tchx84.Flatseal \
   com.heroicgameslauncher.hgl \
@@ -13,8 +14,7 @@ flatpak install -y flathub \
   net.davidotek.pupgui2 \
   org.qbittorrent.qBittorrent \
   com.rustdesk.RustDesk \
-  org.telegram.desktop \
-  org.videolan.VLC
+  org.telegram.desktop
 
 flatpak override --user --device=dri com.brave.Browser
 flatpak override --user --device=dri org.mozilla.firefox
