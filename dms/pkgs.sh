@@ -25,7 +25,7 @@ PKGS=(
     geoclue
     gnome-boxes
     gnome-calculator
-    gnome-keyring
+    #gnome-keyring
     gnome-text-editor
     grsync
     gvfs
@@ -52,6 +52,7 @@ PKGS=(
     nvidia-settings
     nvidia-utils
     onnxruntime-cpu
+    oo7
     os-prober
     papirus-icon-theme
     pkgfile
