@@ -39,6 +39,7 @@ sensors-detect --auto > /dev/null
 
 systemctl enable coolercontrold
 systemctl enable greetd
+systemctl --global enable oo7-daemon.service
 
 cat <<'EOF' > /etc/modprobe.d/nvidia.conf
 options nvidia_drm modeset=1
@@ -71,8 +72,6 @@ account    include      system-local-login
 session    include      system-local-login
 session    optional     pam_oo7.so auto_start
 EOF
-
-systemctl --global enable oo7-daemon.service
 
 if [ -f /etc/default/grub ]; then
     sed -i 's/^#\(GRUB_DISABLE_OS_PROBER=false\)/\1/' /etc/default/grub
