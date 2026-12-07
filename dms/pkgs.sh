@@ -11,6 +11,7 @@ PKGS=(
     cava
     cdrtools
     celluloid
+    cliphist
     coolercontrol
     crow-translate
     cups-pk-helper
