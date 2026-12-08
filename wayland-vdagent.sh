@@ -2,7 +2,7 @@
 
 cd ~
 
-sudo pacman -S --needed --nocinfirm spice-vdagent wl-clipboard cargo
+sudo pacman -S --needed --noconfirm spice-vdagent wl-clipboard cargo
 sudo systemctl start spice-vdagentd
 
 git clone https://github.com/v-dermichev/wayland-vdagent
