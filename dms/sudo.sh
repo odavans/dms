@@ -73,20 +73,20 @@ session    include      system-local-login
 session    optional     pam_oo7.so auto_start
 EOF
 
-if [ -f /etc/default/grub ]; then
-    sed -i 's/^#\(GRUB_DISABLE_OS_PROBER=false\)/\1/' /etc/default/grub
-
-    for param in "GRUB_DISABLE_UEFI_FIRMWARE=true" "GRUB_DISABLE_BOOTNEXT=true"; do
-        key="${param%%=*}"
-        if grep -qE "^#?${key}=" /etc/default/grub; then
-            sed -i "s|^#\?${key}=.*|${param}|" /etc/default/grub
-        else
-            echo "${param}" >> /etc/default/grub
-        fi
-    done
-
-    grub-mkconfig -o /boot/grub/grub.cfg
-fi
+#if [ -f /etc/default/grub ]; then
+#    sed -i 's/^#\(GRUB_DISABLE_OS_PROBER=false\)/\1/' /etc/default/grub
+#
+#    for param in "GRUB_DISABLE_UEFI_FIRMWARE=true" "GRUB_DISABLE_BOOTNEXT=true"; do
+#        key="${param%%=*}"
+#        if grep -qE "^#?${key}=" /etc/default/grub; then
+#            sed -i "s|^#\?${key}=.*|${param}|" /etc/default/grub
+#        else
+#            echo "${param}" >> /etc/default/grub
+#        fi
+#    done
+#
+#    grub-mkconfig -o /boot/grub/grub.cfg
+#fi
 
 echo "ntsync" > /etc/modules-load.d/ntsync.conf
 echo "i2c-dev" > /etc/modules-load.d/i2c-dev.conf
