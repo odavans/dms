@@ -12,3 +12,6 @@ sudo cp target/release/wayland-vdagent /usr/local/bin/
 
 mkdir -p ~/.config/labwc
 echo "wayland-vdagent &" >> ~/.config/labwc/autostart
+
+cd ..
+rm -rf wayland-vdagent
