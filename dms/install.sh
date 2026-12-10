@@ -10,6 +10,8 @@ cd "$REPO_DIR/dms"
 
 sudo -v
 
+sudo bash tweaks.sh
+
 sudo bash pkgs.sh
 
 bash paru.sh
