@@ -1,10 +1,10 @@
 #!/bin/bash
 
-REPO_DIR="$HOME/.local/share/postinstall"
+REPO_DIR="$HOME/.local/share/dms"
 
 mkdir -p "$(dirname "$REPO_DIR")"
 
-git clone https://github.com/odavans/postinstall.git "$REPO_DIR"
+git clone https://github.com/odavans/dms.git "$REPO_DIR"
 
 cd "$REPO_DIR/fedora"
 
