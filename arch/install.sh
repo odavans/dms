@@ -1,6 +1,6 @@
 #!/bin/bash
 
-REPO_DIR="$HOME/.local/share/postinstall"
+REPO_DIR="$HOME/.local/share/dms"
 
 mkdir -p "$(dirname "$REPO_DIR")"
 
