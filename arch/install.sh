@@ -6,7 +6,7 @@ mkdir -p "$(dirname "$REPO_DIR")"
 
 git clone https://github.com/odavans/dms.git "$REPO_DIR"
 
-cd "$REPO_DIR/dms"
+cd "$REPO_DIR/arch"
 
 sudo -v
 
