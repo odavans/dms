@@ -4,7 +4,7 @@ REPO_DIR="$HOME/.local/share/postinstall"
 
 mkdir -p "$(dirname "$REPO_DIR")"
 
-git clone https://github.com/odavans/postinstall.git "$REPO_DIR"
+git clone https://github.com/odavans/dms.git "$REPO_DIR"
 
 cd "$REPO_DIR/dms"
 
