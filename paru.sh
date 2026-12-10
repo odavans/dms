@@ -1,5 +1,9 @@
 #!/bin/bash
 
+sudo sed -i 's/^#\?MAKEFLAGS=.*/MAKEFLAGS="-j$(nproc)"/' /etc/makepkg.conf
+sudo sed -i 's|^#BUILDDIR=/tmp/makepkg|BUILDDIR=/tmp/makepkg|' /etc/makepkg.conf
+sudo sed -i 's/^#\?ParallelDownloads.*/ParallelDownloads = 10/' /etc/pacman.conf
+
 cd ~
 sudo pacman -S base-devel --noconfirm --needed
 git clone https://aur.archlinux.org/paru.git
