@@ -10,9 +10,6 @@ mkdir -p "$(dirname "$REPO_DIR")"
 git clone "$REPO_URL" "$REPO_DIR"
 cd "$REPO_DIR/arch"
 
-sudo -v
-while true; do sudo -n true; sleep 60; kill -0 "$$" || exit; done 2>/dev/null &
-
 sudo bash tweaks.sh
 sudo bash pkgs.sh
 bash paru.sh
