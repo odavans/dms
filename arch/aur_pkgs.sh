@@ -7,7 +7,7 @@ AUR_PKGS=(
     limine-mkinitcpio-hook
     nautilus-open-any-terminal
     payload-dumper-go-bin
-    protonup-qt-bin
+    protonup-qt
     rustdesk-bin
     shelly-bin
 )
