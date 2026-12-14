@@ -39,6 +39,7 @@ PKGS=(
     lib32-mangohud
     lib32-nvidia-utils
     libappindicator
+    libayatana-appindicator
     libreoffice-fresh
     linux-zen-headers
     liquidctl
