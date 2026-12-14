@@ -54,13 +54,15 @@ PKGS=(
     nvidia-utils
     onnxruntime-cpu
     oo7
-    os-prober
     papirus-icon-theme
     pkgfile
     power-profiles-daemon
     proton-vpn-gtk-app
     qbittorrent
     qt5-base
+    qt6-5compat
+    qt6-multimedia
+    qt6-multimedia-ffmpeg
     qt6-tools
     rpmextract
     seahorse
