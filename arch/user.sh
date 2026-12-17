@@ -26,15 +26,6 @@ if [[ -f "$CONF_FILE" ]]; then
         "$CONF_FILE"
 fi
 
-#cat <<'EOF' > "$HOME/.config/xdg-desktop-portal/portals.conf"
-#[preferred]
-#default=gnome;gtk;
-#org.freedesktop.impl.portal.Access=gtk
-#org.freedesktop.impl.portal.Notification=gtk
-#org.freedesktop.impl.portal.Secret=gnome-keyring
-#org.freedesktop.impl.portal.RemoteDesktop=hypr-kdeconnect
-#EOF
-
 echo "set -g fish_greeting" >> "$HOME/.config/fish/config.fish"
 
 for size in 16x16 22x22 24x24; do
