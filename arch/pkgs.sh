@@ -26,13 +26,11 @@ PKGS=(
     geoclue
     gnome-boxes
     gnome-calculator
-    #gnome-keyring
     gnome-text-editor
     grsync
     gvfs
     gvfs-mtp
     i2c-tools
-    #kdeconnect
     kimageformats
     lhasa
     lib32-gamemode
@@ -82,7 +80,6 @@ PKGS=(
     wl-clipboard
     wtype
     xdg-desktop-portal-gnome
-    #xdg-user-dirs-gtk
     xorg-fonts-misc
     zip
 )
