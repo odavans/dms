@@ -5,6 +5,7 @@ PKGS=(
     android-tools
     android-udev
     archlinux-appstream-data
+    base-devel
     breeze-cursors
     bzip3
     cabextract
