@@ -48,19 +48,6 @@ EOF
 
 mkinitcpio -P
 
-#cat <<'EOF' > /etc/pam.d/greetd
-#%PAM-1.0
-
-#auth       required     pam_securetty.so
-#auth       requisite    pam_nologin.so
-#auth       include      system-local-login
-#auth       optional     pam_gnome_keyring.so
-#account    include      system-local-login
-#session    include      system-local-login
-#session    optional     pam_gnome_keyring.so auto_start
-#EOF
-
-
 cat <<'EOF' > /etc/pam.d/greetd
 #%PAM-1.0
 
@@ -73,21 +60,6 @@ session    include      system-local-login
 session    optional     pam_oo7.so auto_start
 EOF
 
-#if [ -f /etc/default/grub ]; then
-#    sed -i 's/^#\(GRUB_DISABLE_OS_PROBER=false\)/\1/' /etc/default/grub
-#
-#    for param in "GRUB_DISABLE_UEFI_FIRMWARE=true" "GRUB_DISABLE_BOOTNEXT=true"; do
-#        key="${param%%=*}"
-#        if grep -qE "^#?${key}=" /etc/default/grub; then
-#            sed -i "s|^#\?${key}=.*|${param}|" /etc/default/grub
-#        else
-#            echo "${param}" >> /etc/default/grub
-#        fi
-#    done
-#
-#    grub-mkconfig -o /boot/grub/grub.cfg
-#fi
-
 echo "ntsync" > /etc/modules-load.d/ntsync.conf
 echo "i2c-dev" > /etc/modules-load.d/i2c-dev.conf
 
@@ -98,9 +70,5 @@ EOF
 chsh -s /usr/bin/fish "$USER_NAME"
 
 sed -i 's|command = "agreety --cmd /bin/sh"|command = "/usr/bin/dms-greeter --command niri"|' /etc/greetd/config.toml
-
-#sed -i 's/^#\?MAKEFLAGS=.*/MAKEFLAGS="-j$(nproc)"/' /etc/makepkg.conf
-#sed -i 's|^#BUILDDIR=/tmp/makepkg|BUILDDIR=/tmp/makepkg|' /etc/makepkg.conf
-#sed -i 's/^#\?ParallelDownloads.*/ParallelDownloads = 10/' /etc/pacman.conf
 
 limine-scan
