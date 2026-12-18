@@ -18,4 +18,4 @@ flatpak install -y flathub \
 
 flatpak override --user --device=dri com.brave.Browser
 flatpak override --user --device=dri org.mozilla.firefox
-flatpak override --user --device=dri org.videolan.VLC
+flatpak override --user --device=dri io.github.celluloid_player.Celluloid
