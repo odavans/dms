@@ -38,7 +38,7 @@ usermod -aG i2c,plugdev "$USER_NAME"
 sensors-detect --auto > /dev/null
 
 systemctl enable coolercontrold
-systemctl enable greetd
+#systemctl enable greetd
 systemctl --global enable oo7-daemon.service
 
 cat <<'EOF' > /etc/modprobe.d/nvidia.conf
