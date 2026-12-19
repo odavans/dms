@@ -2,7 +2,7 @@
 set -e
 
 if command -v pacman >/dev/null; then
-  sudo pacman -S --needed --noconfirm spice-vdagent wl-clipboard cargo
+  sudo pacman -S --needed --noconfirm spice-vdagent wl-clipboard cargo base-devel git
 elif command -v dnf >/dev/null; then
   sudo dnf install -y spice-vdagent wl-clipboard cargo
 fi
