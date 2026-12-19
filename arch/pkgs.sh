@@ -85,4 +85,4 @@ PKGS=(
     zip
 )
 
-pacman -S --noconfirm --needed "${PKGS[@]}"
+pacman -S --needed --noconfirm "${PKGS[@]}"
