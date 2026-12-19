@@ -10,6 +10,7 @@ fi
 sudo systemctl enable --now spice-vdagentd
 
 cd ~
+
 git clone https://github.com/v-dermichev/wayland-vdagent
 cd wayland-vdagent
 cargo build --release
